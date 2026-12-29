@@ -16,11 +16,13 @@ $(call inherit-product, device/motorola/cancunf/device.mk)
 $(call inherit-product, vendor/rr/config/common_full_phone.mk)
 TARGET_SCREEN_WIDTH := 1080
 
-PRODUCT_NAME := lineage_cancunf
+PRODUCT_NAME := rr_cancunf
 PRODUCT_DEVICE := cancunf
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
 PRODUCT_MODEL := moto g54 5G
+RR_MAINTAINER := Yash Patwari
+WITH_GMS := true
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
