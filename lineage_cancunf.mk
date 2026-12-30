@@ -30,9 +30,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceName=cancunf \
     BuildDesc="cancunf_g_sysq-user 15 V1TDS35H.83-20-5-14 24971a-330658 release-keys" \
     BuildFingerprint=motorola/cancunf_g_sysq/cancunf:15/V1TDS35H.83-20-5-14/24971a-330658:user/release-keys
-
-PRODUCT_MANUFACTURER_FOR_ATTESTATION := motorola
-PRODUCT_BRAND_FOR_ATTESTATION := motorola
-PRODUCT_DEVICE_FOR_ATTESTATION := cancunf
-PRODUCT_NAME_FOR_ATTESTATION := moto g54 5G
-PRODUCT_MODEL_FOR_ATTESTATION := moto g54 5G
