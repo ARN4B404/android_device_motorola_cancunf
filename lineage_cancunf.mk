@@ -13,24 +13,23 @@ TARGET_SUPPORTS_OMX_SERVICE := false
 $(call inherit-product, device/motorola/cancunf/device.mk)
 
 # Inherit some common PixelOS stuff.
-$(call inherit-product, vendor/voltage/config/common_full_phone.mk)
+RISING_BATTERY_CAPACITY := 6000
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 TARGET_SCREEN_WIDTH := 1080
 
-PRODUCT_NAME := voltage_cancunf
+PRODUCT_NAME := lineage_cancunf
 PRODUCT_DEVICE := cancunf
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
 PRODUCT_MODEL := moto g54 5G
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
+WITH_GMS := true
 
+RISING_MAINTAINER := Yash Patwari
 PRODUCT_BUILD_PROP_OVERRIDES += \
+    RisingChipset="Dimensity 7020" \
+    RisingMaintainer="Yash Patwari" \
     DeviceName=cancunf \
     BuildDesc="cancunf_g_sysq-user 15 V1TDS35H.83-20-5-14 24971a-330658 release-keys" \
     BuildFingerprint=motorola/cancunf_g_sysq/cancunf:15/V1TDS35H.83-20-5-14/24971a-330658:user/release-keys
-
-PRODUCT_MANUFACTURER_FOR_ATTESTATION := motorola
-PRODUCT_BRAND_FOR_ATTESTATION := motorola
-PRODUCT_DEVICE_FOR_ATTESTATION := cancunf
-PRODUCT_NAME_FOR_ATTESTATION := moto g54 5G
-PRODUCT_MODEL_FOR_ATTESTATION := moto g54 5G
