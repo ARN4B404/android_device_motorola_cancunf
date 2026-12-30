@@ -13,7 +13,7 @@ TARGET_SUPPORTS_OMX_SERVICE := false
 $(call inherit-product, device/motorola/cancunf/device.mk)
 
 # Inherit some common PixelOS stuff.
-$(call inherit-product, vendor/crDroid/config/common_full_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 WITH_GMS := true
 $(call inherit-product, vendor/gms/gms_full.mk)
 TARGET_SCREEN_WIDTH := 1080
